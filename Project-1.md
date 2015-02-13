@@ -103,7 +103,7 @@ Analyzing the NYC Subway Dataset-Michal Nadolny
 	ENTRIESn_hourly in regression model I used the gradient descent as
 	implemented in exercise 3.5, here is the chart it produced. I also
 	experimented with OLD using Statsmodels.</SPAN></FONT></P>
-	<P><IMG SRC="P1ShortQuestions_html_m2104ca84.jpg" NAME="graphics4" ALIGN=LEFT WIDTH=651 HEIGHT=475 BORDER=0><FONT FACE="Liberation Sans Narrow, sans-serif"><B>2.2
+	<P><IMG SRC="/mnads/Nano/blob/master/project1/overall.png?raw=true" NAME="graphics4" ALIGN=LEFT WIDTH=651 HEIGHT=475 BORDER=0><FONT FACE="Liberation Sans Narrow, sans-serif"><B>2.2
 	What features (input variables) did you use in your model? Did you
 	use any dummy variables as part of your features?</B></FONT></P>
 	<P><FONT FACE="Liberation Sans Narrow, sans-serif"><SPAN STYLE="font-weight: normal">For
@@ -242,7 +242,7 @@ strong multicollinearity or other numerical problems.</PRE><P STYLE="font-weight
 	I also have other graphs in my ipython notebook which I was
 	experimenting with. Here this shows the most ridership when it
 	doesn't rain at 12pm.</FONT></P>
-	<P><IMG SRC="P1ShortQuestions_html_m3daa5b75.png" NAME="graphics3" ALIGN=LEFT WIDTH=665 HEIGHT=467 BORDER=0><BR><BR>
+	<P><IMG SRC="/mnads/Nano/blob/master/project1/freqperhr.png?raw=true" NAME="graphics3" ALIGN=LEFT WIDTH=665 HEIGHT=467 BORDER=0><BR><BR>
 	</P>
 	<P><FONT FACE="Liberation Sans Narrow, sans-serif"><B>3.2 One
 	visualization can be more freeform. Some suggestions are:</B></FONT></P>
@@ -257,7 +257,7 @@ strong multicollinearity or other numerical problems.</PRE><P STYLE="font-weight
 	is another view of how many people are entering and exiting per hour
 	on rainy and non rainy days. We see most entries are on non rainy
 	days.</FONT></P>
-	<P><IMG SRC="P1ShortQuestions_html_2d6c2a06.png" NAME="graphics1" ALIGN=LEFT WIDTH=653 HEIGHT=410 BORDER=0><IMG SRC="P1ShortQuestions_html_m41803138.png" NAME="graphics2" ALIGN=LEFT WIDTH=599 HEIGHT=380 BORDER=0><BR><BR>
+	<P><IMG SRC="/mnads/Nano/blob/master/project1/fig2.png?raw=true" NAME="graphics1" ALIGN=LEFT WIDTH=653 HEIGHT=410 BORDER=0><IMG SRC="/mnads/Nano/blob/master/project1/fig3.png?raw=true" NAME="graphics2" ALIGN=LEFT WIDTH=599 HEIGHT=380 BORDER=0><BR><BR>
 	</P>
 	<H1 CLASS="western"><FONT FACE="Liberation Sans Narrow, sans-serif">Section
 	4. Conclusion</FONT></H1>
