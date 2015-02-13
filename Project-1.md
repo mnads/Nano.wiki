@@ -1,29 +1,7 @@
 [Click here to view the Python Notebook in nbviewer](http://nbviewer.ipython.org/github/mnads/Nano/blob/master/project1/Project%201.ipynb)
 
 
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<HTML>
-<HEAD>
-	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=utf-8">
-	<TITLE></TITLE>
-	<META NAME="GENERATOR" CONTENT="LibreOffice 3.5  (Linux)">
-	<META NAME="CREATED" CONTENT="20150109;22015500">
-	<META NAME="CHANGED" CONTENT="20150119;273400">
-	<STYLE TYPE="text/css">
-	<!--
-		@page { margin: 0.51in }
-		P { margin-bottom: 0.08in }
-		H1 { margin-bottom: 0.08in }
-		H1.western { font-family: "Liberation Serif", serif }
-		H1.cjk { font-family: "Droid Sans Fallback" }
-		H1.ctl { font-family: "FreeSans" }
-		PRE.cjk { font-family: "Droid Sans Fallback", monospace }
-		PRE.ctl { font-family: "FreeSerif", monospace }
-		A:link { so-language: zxx }
-	-->
-	</STYLE>
-</HEAD>
-<BODY LANG="en-US" DIR="LTR">
+
 <P ALIGN=CENTER STYLE="margin-bottom: 0in">Analyzing the NYC Subway
 Dataset</P>
 <P ALIGN=CENTER STYLE="margin-bottom: 0in">Michal Nadolny</P>
@@ -384,7 +362,3 @@ strong multicollinearity or other numerical problems.</PRE><P STYLE="font-weight
 	<P><BR><BR>
 	</P>
 </DIV>
-<P STYLE="margin-bottom: 0in"><BR>
-</P>
-</BODY>
-</HTML>
