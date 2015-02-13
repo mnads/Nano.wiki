@@ -1,4 +1,4 @@
-<a href="http://nbviewer.ipython.org/github/mnads/Nano/blob/master/project1/Project%201.ipynb">Click here to view the Python Notebook in nbviewer</a>
+<a href="http://nbviewer.ipython.org/github/mnads/Nano/blob/master/project1/Project%201.ipynb" target="_blank">Click here to view the Python Notebook in nbviewer</a>
 
 Analyzing the NYC Subway Dataset-Michal Nadolny
 
