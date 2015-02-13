@@ -1,10 +1,7 @@
-[Click here to view the Python Notebook in nbviewer](http://nbviewer.ipython.org/github/mnads/Nano/blob/master/project1/Project%201.ipynb)
+<a href="http://nbviewer.ipython.org/github/mnads/Nano/blob/master/project1/Project%201.ipynb">Click here to view the Python Notebook in nbviewer</a>
 
+Analyzing the NYC Subway Dataset-Michal Nadolny
 
-
-<P ALIGN=CENTER STYLE="margin-bottom: 0in">Analyzing the NYC Subway
-Dataset</P>
-<P ALIGN=CENTER STYLE="margin-bottom: 0in">Michal Nadolny</P>
 <DIV ID="contents" DIR="LTR">
 	<H1 CLASS="western"><A NAME="h.kc20dgddybm6"></A><FONT FACE="Liberation Sans Narrow, sans-serif">Overview</FONT></H1>
 	<P><FONT FACE="Liberation Sans Narrow, sans-serif"><B>In this
